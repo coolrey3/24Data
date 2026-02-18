@@ -4,7 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "grunt concat uglify cssmin",
+    "watch": "grunt watch",
+    "lint": "eslint library/js/script.js",
+    "lint:fix": "eslint library/js/script.js --fix",
+    "start": "grunt default"
   },
   "keywords": [],
   "author": "",
@@ -20,6 +25,8 @@
     "grunt-contrib-cssmin": "^3.0.0",
     "grunt-contrib-imagemin": "^3.1.0",
     "grunt-contrib-sass": "^1.0.0",
-    "grunt-contrib-uglify": "^4.0.1"
+    "grunt-contrib-uglify": "^4.0.1",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
   }
 }
